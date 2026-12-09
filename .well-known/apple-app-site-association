@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["AT4DW8T9YJ.com.abnerlinares.assistant"],
+        "components": [{ "/": "/assistant/*", "comment": "Meta AI glasses hand-off" }]
+      }
+    ]
+  }
+}
